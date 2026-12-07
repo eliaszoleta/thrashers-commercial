@@ -42,10 +42,16 @@
 
 ## Leads
 
-- The quote form posts to `/api/quote`, which forwards to a webhook (GoHighLevel "Inbound Webhook").
-  Set `DEFAULT_WEBHOOK_URL` in `src/routes/api.quote.ts` or the `GHL_QUOTE_WEBHOOK_URL` Vercel env var,
-  and have that workflow email each lead to the owners (the Starter plan promises an email alert per
-  submission). Until it's set, the form tells visitors to call or email instead (nothing is lost silently).
+- The quote form posts to `/api/quote` (`src/routes/api.quote.ts`), which sends the lead, server to server, to
+  Clean Estimator's `https://www.cleanestimator.com/api/website-lead`. That endpoint emails the owners
+  (the email on Thrasher's website request) every answer from the form, reply-to the visitor
+  (cleaning-quote-estimator `backend/src/routes/websiteLead.js`). No keys live in this repo.
+- **It finds Thrasher's by this site's address**: the Sample Site URL, Live website or chosen domain saved on
+  the request in Clean Estimator's Admin > Request must match the host the site is served from (with or
+  without `www.`). So once the site is on its real domain, put that domain in "Live website". For an address
+  that isn't saved there, set `CLEAN_ESTIMATOR_SITE_ID` (the request's id) in Vercel.
+- Optional: also forward to a GoHighLevel Inbound Webhook by setting `GHL_QUOTE_WEBHOOK_URL` in Vercel.
+- The visitor sees success if either one took the lead; otherwise the form asks them to call or email.
 
 ## Photos
 

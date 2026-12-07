@@ -221,7 +221,13 @@ export function QuoteRequestForm({
           city,
           service,
           property_size: propertySize,
+          // Plain labels for the lead email (the stored values carry a "Home:" style prefix).
+          property_size_label:
+            size.options.find((o) => o.value === propertySize)?.label ?? propertySize,
+          size_label: size.label,
           frequency,
+          frequency_label: frequencyLabel(service).replace("?", ""),
+          time_zone: Intl.DateTimeFormat().resolvedOptions().timeZone,
           notes,
           page_url: window.location.href,
           company_website: honeypot,
