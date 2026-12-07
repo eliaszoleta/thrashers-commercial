@@ -2,7 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { AREAS_SHORT, BUSINESS_INFO, PHONE_HREF, SOCIAL_LINKS } from "../lib/business-data";
 import { AREA_PAGES, SERVICE_PAGES } from "../lib/seo-content";
-import { HardHat, Mail, Menu, X, MapPin, Phone, Users } from "lucide-react";
+import { HardHat, Mail, Menu, X, MapPin, Phone } from "lucide-react";
 
 const NAV_LINKS = [
   { to: "/", label: "Home" },
@@ -53,10 +53,6 @@ export function SiteHeader() {
             <span className="hidden sm:inline">{AREAS_SHORT}</span>
           </span>
           <span className="hidden md:flex items-center gap-1.5">
-            <Users className="w-3.5 h-3.5 text-accent" />
-            Owner-run by two sisters
-          </span>
-          <span className="hidden xl:flex items-center gap-1.5">
             <HardHat className="w-3.5 h-3.5 text-accent" />
             New construction cleaning specialists
           </span>
