@@ -29,7 +29,8 @@
 ## Design
 
 - Deep pine green primary + warm copper accent on a cool off-white background (`src/styles.css`),
-  Archivo (display) + Source Sans 3 (body), squarer corners (0.6rem radius) than the other client sites
+  DM Sans everywhere ("DM Sans", Helvetica, Arial, sans-serif; client's choice, 2026-12-07, replacing
+  Archivo + Source Sans 3), squarer corners (0.6rem radius) than the other client sites
   for a sturdier, job-site feel. `DecorGrid` (a faint blueprint grid, `SeoSections.tsx`) is this site's
   decorative motif, a nod to the new-construction work.
 
