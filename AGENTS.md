@@ -57,8 +57,11 @@
 ## Photos
 
 - All photos are generic stock images from the pool shared across our cleaning-client sites (none are
-  another client's own job photos); swap in real job photos when the owners send them. Air Duct Cleaning
-  has no photo yet and shows the branded icon panel.
+  another client's own job photos); swap in real job photos when the owners send them. The New
+  Construction (`new-construction-job-site-...`), Tile & Grout, Dryer Vent and Air Duct photos were
+  supplied on 2026-12-07 to replace mismatched ones; the old finished-kitchen photo
+  (`new-construction-cleaning-clarksville-tn.jpg`) is still used on the home page "From Job Site to
+  Move-In Ready" block and the About page.
 - The home page "Our Work" gallery (`WORK_GALLERY`) is empty on purpose -- it labels each photo with a
   town, so it's only for real job photos. It renders once it has entries (photos in `public/gallery/`).
 - Keep uploads under ~1600px wide and use town-specific names/alt text.

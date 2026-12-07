@@ -71,8 +71,8 @@ export const CORE_SPECIALTIES: Specialty[] = [
     badge: "Our Specialty",
     summary:
       "Builder's dust, stickers and debris gone, so a newly built home is ready to move into.",
-    image: "/images/new-construction-cleaning-clarksville-tn.jpg",
-    imageAlt: "Freshly cleaned kitchen in a newly built home near Clarksville, TN",
+    image: "/images/new-construction-job-site-clarksville-tn.jpg",
+    imageAlt: "Newly built home interior with construction materials and dust before final cleaning near Clarksville, TN",
   },
   {
     id: "commercial-cleaning",
@@ -112,7 +112,7 @@ export const CORE_SPECIALTIES: Specialty[] = [
     badge: "Kitchens & Baths",
     summary: "Grimy grout lines and dull tile scrubbed back to clean.",
     image: "/images/tile-grout-cleaning-dickson-tn.jpg",
-    imageAlt: "Clean tiled bathroom with a freestanding tub in Dickson, TN",
+    imageAlt: "Tile floor being steam cleaned with a spinning surface tool, showing clean grout lines, in Dickson, TN",
   },
   {
     id: "dryer-vent-cleaning",
@@ -120,14 +120,15 @@ export const CORE_SPECIALTIES: Specialty[] = [
     badge: "Safety First",
     summary: "Lint cleared from the dryer vent so your dryer runs better and safer.",
     image: "/images/dryer-vent-cleaning-erin-tn.jpg",
-    imageAlt: "Laundry area with a stacked washer and dryer in Erin, TN",
+    imageAlt: "Technician fitting a foil dryer vent duct to the wall vent in Erin, TN",
   },
   {
     id: "air-duct-cleaning",
     title: "Air Duct Cleaning",
     badge: "Cleaner Air",
     summary: "Dust and debris cleaned out of your home's or building's air ducts.",
-    // No matching photo yet -- shows the branded icon panel.
+    image: "/images/air-duct-cleaning-clarksville-tn.jpg",
+    imageAlt: "Ceiling air vent cover being removed for air duct cleaning in Clarksville, TN",
   },
 ];
 

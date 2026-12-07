@@ -155,8 +155,8 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
       QUOTE_FAQ,
     ],
-    image: "/images/new-construction-cleaning-clarksville-tn.jpg",
-    imageAlt: "Freshly cleaned kitchen in a newly built home near Clarksville, TN",
+    image: "/images/new-construction-job-site-clarksville-tn.jpg",
+    imageAlt: "Newly built home interior with construction materials and dust before final cleaning near Clarksville, TN",
   },
   {
     slug: "commercial-cleaning",
@@ -583,7 +583,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       QUOTE_FAQ,
     ],
     image: "/images/tile-grout-cleaning-dickson-tn.jpg",
-    imageAlt: "Clean tiled bathroom with a freestanding tub in Dickson, TN",
+    imageAlt: "Tile floor being steam cleaned with a spinning surface tool, showing clean grout lines, in Dickson, TN",
   },
   {
     slug: "dryer-vent-cleaning",
@@ -649,13 +649,15 @@ export const SERVICE_PAGES: ServicePage[] = [
       QUOTE_FAQ,
     ],
     image: "/images/dryer-vent-cleaning-erin-tn.jpg",
-    imageAlt: "Laundry area with a stacked washer and dryer in Erin, TN",
+    imageAlt: "Technician fitting a foil dryer vent duct to the wall vent in Erin, TN",
   },
   {
     slug: "air-duct-cleaning",
     name: "Air Duct Cleaning",
     formValue: "Air Duct Cleaning",
     specialtyId: "air-duct-cleaning",
+    image: "/images/air-duct-cleaning-clarksville-tn.jpg",
+    imageAlt: "Ceiling air vent cover being removed for air duct cleaning in Clarksville, TN",
     metaTitle: "Air Duct Cleaning in Clarksville & Dickson, TN | Thrasher's",
     metaDescription:
       "Air duct cleaning for homes and businesses in Clarksville, Dickson, Erin and nearby Tennessee towns. Great after construction. Call (931) 305-3494.",
