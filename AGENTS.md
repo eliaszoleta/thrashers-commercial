@@ -1,0 +1,65 @@
+# Project notes
+
+- Website for Thrasher's Commercial Cleaning (owners Lisa Thrasher and Michelle Roden, two sisters),
+  serving Erin, Clarksville, Dickson, Dover, Waverly, McEwen and Cumberland City, Tennessee.
+  Clean Estimator "Starter" website plan (quote form + email alerts; no AI chatbot).
+  Standalone; edit it directly in this repo.
+- Built from the same template as our other cleaning-client sites (Charismagick, Suds, Cleaning Sister).
+- Business details (phone, email, address, owners, towns) live in `BUSINESS_INFO` / `SERVICE_TOWNS` in
+  `src/lib/business-data.ts`.
+- **Only state what the owners gave us** on their application (Dec 6, 2026): name, owners, "2 sisters
+  cleaning newly built homes", phone, email, street address, services and towns. No prices, years in
+  business, licensed/insured claims, reviews or quotes from the owners -- add them only once confirmed.
+- The street address (311 H and K Drive) came without a town or ZIP: the site shows it with "Tennessee"
+  and the LocalBusiness schema leaves `addressLocality` out. Add the town/ZIP once confirmed.
+- Calls only: the application didn't say the number takes texts, so there's no SMS link.
+- No logo file was provided -- `SiteNavigation.tsx`'s `Logo` is a "T" monogram + text wordmark.
+  Swap in a real `/public/logo.png` once one exists. `public/favicon.svg` is the same monogram.
+- No reviews yet -- `TESTIMONIALS` is intentionally empty. Don't invent testimonials.
+
+## Services
+
+- New Construction Cleaning leads (it's how the owners describe the business), then the seven services
+  they ticked: Commercial, House, Apartment, Carpet, Tile & Grout, Dryer Vent, Air Duct.
+- Cards: `CORE_SPECIALTIES` in `business-data.ts`. Pages: `SERVICE_PAGES` in `src/lib/seo-content.ts`
+  → `/services/:slug`. Town pages: `AREA_PAGES` (same file) → `/service-areas/:slug`. Both are added
+  to the sitemap automatically. The quote form's service list is `SERVICE_OPTIONS` in
+  `QuoteRequestForm.tsx` (its size / "how often" vs "when" questions change per service).
+
+## Design
+
+- Deep pine green primary + warm copper accent on a cool off-white background (`src/styles.css`),
+  Archivo (display) + Source Sans 3 (body), squarer corners (0.6rem radius) than the other client sites
+  for a sturdier, job-site feel. `DecorGrid` (a faint blueprint grid, `SeoSections.tsx`) is this site's
+  decorative motif, a nod to the new-construction work.
+
+## SEO
+
+- Site URL for canonical tags, Open Graph, JSON-LD and the sitemap comes from `SITE_URL` (Vercel env var)
+  or, if unset, Vercel's production domain. After connecting a custom domain, redeploy once.
+- Per-page tags come from `pageHead()` in `src/lib/seo.ts`; site-wide LocalBusiness schema lives in
+  `src/routes/__root.tsx`. `/sitemap.xml` and `/robots.txt` are server routes in `src/routes/`.
+
+## Leads
+
+- The quote form posts to `/api/quote`, which forwards to a webhook (GoHighLevel "Inbound Webhook").
+  Set `DEFAULT_WEBHOOK_URL` in `src/routes/api.quote.ts` or the `GHL_QUOTE_WEBHOOK_URL` Vercel env var,
+  and have that workflow email each lead to the owners (the Starter plan promises an email alert per
+  submission). Until it's set, the form tells visitors to call or email instead (nothing is lost silently).
+
+## Photos
+
+- All photos are generic stock images from the pool shared across our cleaning-client sites (none are
+  another client's own job photos); swap in real job photos when the owners send them. Air Duct Cleaning
+  has no photo yet and shows the branded icon panel.
+- The home page "Our Work" gallery (`WORK_GALLERY`) is empty on purpose -- it labels each photo with a
+  town, so it's only for real job photos. It renders once it has entries (photos in `public/gallery/`).
+- Keep uploads under ~1600px wide and use town-specific names/alt text.
+
+## Local development
+
+- `bun install`, then `bun run build`. The dev server (`bun run dev`) currently fails with a
+  `@leadconnector/vite-tanstack-config` "unsupported server-functions-handler transform" error against
+  the locked `@tanstack/start-server-core` -- a template issue, not this site's code; the production
+  build is unaffected. To check pages locally, serve `.vercel/output` (static files + the
+  `functions/__server.func/index.mjs` fetch handler).
