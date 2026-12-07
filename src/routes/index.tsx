@@ -30,7 +30,7 @@ export const Route = createFileRoute("/")({
     pageHead({
       title: "New Construction & Commercial Cleaning | Clarksville, Dickson, Erin TN",
       description:
-        "Thrasher's Commercial Cleaning: two sisters cleaning newly built homes, offices, houses and apartments in Erin, Clarksville, Dickson and nearby, TN. Free quote.",
+        "Thrasher's Commercial Cleaning: a locally owned team cleaning newly built homes, offices, houses and apartments in Erin, Clarksville, Dickson and nearby, TN. Free quote.",
       path: "/",
       jsonLd: [faqJsonLd(HOME_FAQS)],
     }),
@@ -56,7 +56,7 @@ function Eyebrow({
 const TRUST_POINTS = [
   { icon: HardHat, title: "New Builds", sub: "Our specialty" },
   { icon: Building2, title: "Commercial", sub: "Offices & shops" },
-  { icon: Users, title: "Owner-Run", sub: "Two sisters" },
+  { icon: Users, title: "Locally Owned", sub: "Family business" },
   { icon: MapPin, title: "Local", sub: `${AREA_PAGES.length} Middle TN towns` },
 ];
 
@@ -75,8 +75,8 @@ const WHY_US = [
     text: "We know where construction dust settles and what a builder's punch list expects.",
   },
   {
-    title: "Owner-run, start to finish",
-    text: "Sisters Lisa Thrasher and Michelle Roden run the business themselves.",
+    title: "Locally owned and run",
+    text: "Owners Lisa Thrasher and Michelle Roden run the business and stand behind every job.",
   },
   {
     title: "Homes and businesses",
@@ -119,9 +119,8 @@ export function Index() {
               New Construction &amp; Commercial Cleaning in Middle Tennessee
             </h1>
             <p className="text-base sm:text-lg text-primary-foreground/80 max-w-xl leading-relaxed">
-              <strong className="text-white">{BUSINESS_INFO.name}</strong> is two sisters,{" "}
-              {BUSINESS_INFO.owners[0]} and {BUSINESS_INFO.owners[1]}, cleaning newly built homes,
-              offices, houses and apartments across {AREAS_SHORT}.
+              <strong className="text-white">{BUSINESS_INFO.name}</strong> is a locally owned team
+              cleaning newly built homes, offices, houses and apartments across {AREAS_SHORT}.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-3 pt-1">
@@ -285,11 +284,11 @@ export function Index() {
           <div className="lg:col-span-5 space-y-4">
             <Eyebrow icon={Users}>Why choose us</Eyebrow>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-white">
-              Two Sisters Who Clean It Right
+              A Local Team That Cleans It Right
             </h2>
             <p className="text-primary-foreground/75 leading-relaxed">
               Thrasher's is a family business, not a franchise. You deal directly with the owners,
-              and every job gets their attention.
+              and every job is held to their standard.
             </p>
           </div>
           <ul className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">

@@ -54,6 +54,14 @@
 - Optional: also forward to a GoHighLevel Inbound Webhook by setting `GHL_QUOTE_WEBHOOK_URL` in Vercel.
 - The visitor sees success if either one took the lead; otherwise the form asks them to call or email.
 
+## Copy rule: no "two sisters" outside About
+
+- Since 2026-12-07 (our call): only the About page says the business is two sisters. Everywhere else
+  (home, services, areas, footer tagline, meta descriptions) it's a "locally owned team" run by
+  owners Lisa and Michelle. The business can have employees, and copy that reads as two people doing
+  every service themselves undersells it. Naming the owners is fine; "two sisters" and "the owners do
+  the work" are not.
+
 ## Photos
 
 - All photos are generic stock images from the pool shared across our cleaning-client sites (none are

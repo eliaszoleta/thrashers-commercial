@@ -19,7 +19,7 @@ export interface BusinessInfo {
 // (years in business, licensed/insured, reviews) that they haven't given us.
 export const BUSINESS_INFO: BusinessInfo = {
   name: "Thrasher's Commercial Cleaning",
-  tagline: "Two sisters cleaning newly built homes and businesses across Middle Tennessee",
+  tagline: "New construction, commercial and home cleaning across Middle Tennessee",
   owners: ["Lisa Thrasher", "Michelle Roden"],
   phone: "(931) 305-3494",
   phoneRaw: "9313053494",

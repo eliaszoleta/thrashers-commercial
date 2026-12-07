@@ -76,7 +76,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     summary: "Builder's dust, stickers and debris cleaned up so a new home is move-in ready.",
     h1: "New Construction Cleaning in Middle Tennessee",
     intro: [
-      'Cleaning newly built homes is what Thrasher\'s Commercial Cleaning is known for. Sisters Lisa Thrasher and Michelle Roden take a house from "the crew just left" to "ready for the keys": drywall dust off every surface, stickers and residue off windows and fixtures, and floors cleaned from wall to wall.',
+      'Cleaning newly built homes is what Thrasher\'s Commercial Cleaning is known for. Our team takes a house from "the crew just left" to "ready for the keys": drywall dust off every surface, stickers and residue off windows and fixtures, and floors cleaned from wall to wall.',
       `We work with builders, contractors and new homeowners across ${AREAS_LINE}, Tennessee. Tell us where the house is and when it needs to be ready, and we'll fit it into the schedule.`,
     ],
     idealFor: [
@@ -130,7 +130,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
       {
         title: "Owner-run",
-        text: "Two sisters, Lisa and Michelle, running the business and doing the work.",
+        text: "Owners Lisa and Michelle run the business and stand behind every job.",
       },
       {
         title: "Works around your schedule",
@@ -222,8 +222,8 @@ export const SERVICE_PAGES: ServicePage[] = [
         text: "Before opening, after closing or on weekends: whatever keeps your business running.",
       },
       {
-        title: "The owners on the job",
-        text: "Lisa and Michelle run the business themselves, so you always know who's cleaning.",
+        title: "Owners you can reach",
+        text: "Lisa and Michelle run the business themselves, so you always deal directly with the owners.",
       },
       {
         title: "One call for more",
@@ -315,8 +315,8 @@ export const SERVICE_PAGES: ServicePage[] = [
         text: "We work through the house in order so nothing gets skipped.",
       },
       {
-        title: "Two sisters, one standard",
-        text: "Lisa and Michelle run the business and hold every clean to the same standard.",
+        title: "One standard, every clean",
+        text: "Owners Lisa and Michelle hold every clean to the same standard.",
       },
       {
         title: "Your schedule",
@@ -752,7 +752,7 @@ function area(
     stateName: "Tennessee",
     formValue: city,
     metaTitle: `Cleaning Services in ${city}, TN | Thrasher's Commercial Cleaning`,
-    metaDescription: `New construction, commercial, house and carpet cleaning in ${city}, TN (${county}). Owner-run by two sisters. Call ${PHONE} for a free quote.`,
+    metaDescription: `New construction, commercial, house and carpet cleaning in ${city}, TN (${county}). Locally owned and run. Call ${PHONE} for a free quote.`,
     h1: `Cleaning Services in ${city}, TN`,
     intro: [
       intro,
