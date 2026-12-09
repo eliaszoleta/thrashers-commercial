@@ -16,8 +16,11 @@
   with no town). Shown in the footer and on Contact, and in the LocalBusiness schema with town and ZIP.
 - **Name:** the owners typed "legacy sister southern cleaning solution"; the site uses "Legacy Sisters
   Southern Cleaning Solutions" to match their domain. "Legacy Sisters" is the short form in page titles.
-- **Photo of the two sisters:** asked for (two red-headed sisters) on 2026-12-09; waiting on a real photo
-  from the owners. Never use a stock or AI image presented as them.
+- **Picture of the two sisters:** the owners asked for "a picture with two red headed sisters" (2026-12-09).
+  The About page hero now shows a drawn illustration of two red-headed sisters in the brand colors
+  (`public/images/legacy-sisters-illustration.svg`, hand-written SVG). It's a drawing on purpose: never a
+  stock or AI photo presented as them. Swap in a real photo of Lisa and Michelle when they send one. The
+  About page's share image (`ABOUT_IMAGE`) is still the kitchen JPG, since social sites don't show SVGs.
 - Calls only: the application didn't say the number takes texts, so there's no SMS link.
 - No logo file was provided -- `SiteNavigation.tsx`'s `Logo` is an "L" monogram + text wordmark.
   Swap in a real `/public/logo.png` once one exists. `public/favicon.svg` is the same monogram.

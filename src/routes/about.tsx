@@ -12,6 +12,11 @@ import {
 } from "../components/SeoSections";
 
 const ABOUT_IMAGE = "/images/new-construction-cleaning-clarksville-tn.jpg";
+// Drawn illustration of the two sisters (the owners asked for "a picture with two red headed sisters",
+// 2026-12-09). It's a drawing on purpose: never a stock or AI photo passed off as them. Swap in a real
+// photo of Lisa and Michelle when they send one. Kept off the share image (ABOUT_IMAGE) since social
+// sites don't show SVGs.
+const SISTERS_IMAGE = "/images/legacy-sisters-illustration.svg";
 
 export const Route = createFileRoute("/about")({
   head: () =>
@@ -102,8 +107,10 @@ function AboutPage() {
           <div className="lg:col-span-5">
             <div className="rounded-xl overflow-hidden ring-4 ring-accent/30 shadow-xl aspect-4/3">
               <img
-                src={ABOUT_IMAGE}
-                alt="Freshly cleaned kitchen in a newly built home"
+                src={SISTERS_IMAGE}
+                alt="Illustration of two red-headed sisters holding a spray bottle and a feather duster"
+                width={800}
+                height={600}
                 className="w-full h-full object-cover"
                 loading="eager"
               />
