@@ -12,18 +12,24 @@ const NAV_LINKS = [
   { to: "/contact", label: "Contact" },
 ] as const;
 
-// No logo file was supplied with the application -- an "L" monogram + text wordmark avoids
-// inventing a graphic mark the owners haven't approved. Swap for an <img> once a real logo exists.
+// Logo: the illustration of the two sisters (supplied 2026-12-09) beside the text wordmark. On the
+// dark footer it sits on a white tile so the teal shirts stay readable. The favicon is still the
+// "L" monogram (the illustration is unreadable at 16px).
 function Logo({ className = "", light = false }: { className?: string; light?: boolean }) {
   return (
-    <span className={`inline-flex items-center gap-2.5 ${className}`}>
+    <span
+      className={`inline-flex ${light ? "flex-col items-start gap-3" : "items-center gap-2 sm:gap-2.5"} ${className}`}
+    >
       <span
-        className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-lg font-display text-xl font-extrabold ${
-          light ? "bg-accent text-accent-foreground" : "bg-primary text-accent"
-        }`}
-        aria-hidden="true"
+        className={`flex shrink-0 items-center ${light ? "bg-white rounded-lg px-1.5 py-1" : ""}`}
       >
-        L
+        <img
+          src="/images/legacy-sisters-logo.webp"
+          alt=""
+          width={320}
+          height={197}
+          className={light ? "h-16 w-auto" : "h-9 min-[360px]:h-10 sm:h-14 w-auto"}
+        />
       </span>
       <span
         className={`font-display text-lg sm:text-xl font-extrabold leading-none tracking-tight ${
@@ -31,7 +37,7 @@ function Logo({ className = "", light = false }: { className?: string; light?: b
         }`}
       >
         Legacy Sisters
-        <span className="block mt-1 whitespace-nowrap text-[10.5px] font-sans font-bold tracking-[0.14em] uppercase text-accent">
+        <span className="block mt-1 whitespace-nowrap text-[9.5px] tracking-[0.08em] sm:text-[10.5px] sm:tracking-[0.14em] font-sans font-bold uppercase text-accent">
           Southern Cleaning Solutions
         </span>
       </span>

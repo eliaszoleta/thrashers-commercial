@@ -17,14 +17,16 @@
 - **Name:** the owners typed "legacy sister southern cleaning solution"; the site uses "Legacy Sisters
   Southern Cleaning Solutions" to match their domain. "Legacy Sisters" is the short form in page titles.
 - **Picture of the two sisters:** the owners asked for "a picture with two red headed sisters" (2026-12-09).
-  `public/images/legacy-sisters-owners-illustration.webp` (the illustration of the two of them supplied on
-  2026-12-09, transparent background, trimmed to 1200x737) is inset over the home page hero photo (bottom
-  left, in a white frame, where a "Move-in ready" badge used to be) and is the About page hero image (on
-  white). The About page's share image (`ABOUT_IMAGE`) is still the kitchen JPG. A placeholder drawing of
-  mine was used for a few hours before it and is gone.
+  The illustration of the two of them supplied that day (transparent background) is used in two sizes:
+  - **the site logo** (`public/images/legacy-sisters-logo.webp`, 320px wide), beside the "Legacy Sisters /
+    Southern Cleaning Solutions" wordmark in the header (Elias's call, 2026-12-09). In the footer it sits on a
+    white tile above the wordmark, so the teal shirts read on the dark green. The favicon is still the "L"
+    monogram, since the illustration is unreadable at 16px.
+  - **the About page hero image** (`public/images/legacy-sisters-owners-illustration.webp`, 1200x737, on white).
+  It was briefly inset over the home page hero photo; that was taken out, and the "Move-in ready" badge is back.
 - Calls only: the application didn't say the number takes texts, so there's no SMS link.
-- No logo file was provided -- `SiteNavigation.tsx`'s `Logo` is an "L" monogram + text wordmark.
-  Swap in a real `/public/logo.png` once one exists. `public/favicon.svg` is the same monogram.
+- Logo: `SiteNavigation.tsx`'s `Logo` is the sisters illustration + text wordmark (see Picture of the two
+  sisters below). `public/favicon.svg` is an "L" monogram.
 - No reviews yet -- `TESTIMONIALS` is intentionally empty. Don't invent testimonials.
 
 ## Services

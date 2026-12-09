@@ -163,17 +163,16 @@ export function Index() {
                 loading="eager"
               />
             </div>
-            {/* The owners asked for "a picture with two red headed sisters" (2026-12-09); this is the
-                illustration of the two of them that they supplied, inset over the hero photo where people see it. */}
-            <div className="absolute -bottom-6 left-4 sm:left-6 w-40 sm:w-60 lg:w-[280px] bg-card rounded-lg shadow-xl p-1.5 border border-border">
-              <img
-                src="/images/legacy-sisters-owners-illustration.webp"
-                alt="Illustration of the two red-headed sisters who own Legacy Sisters, holding a spray bottle and a feather duster"
-                width={1200}
-                height={737}
-                className="block w-full h-auto rounded-md"
-                loading="eager"
-              />
+            <div className="absolute -bottom-6 left-4 sm:left-6 bg-card text-card-foreground rounded-lg shadow-xl px-4 py-3 flex items-center gap-3 border border-border">
+              <span className="w-10 h-10 rounded-lg bg-primary text-accent flex items-center justify-center shrink-0">
+                <KeyRound className="w-5 h-5" />
+              </span>
+              <span className="leading-tight">
+                <span className="block text-sm font-bold">Move-in ready</span>
+                <span className="block text-xs text-muted-foreground">
+                  New builds cleaned top to bottom
+                </span>
+              </span>
             </div>
           </div>
         </div>
