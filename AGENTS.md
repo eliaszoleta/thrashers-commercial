@@ -17,7 +17,9 @@
 - **Name:** the owners typed "legacy sister southern cleaning solution"; the site uses "Legacy Sisters
   Southern Cleaning Solutions" to match their domain. "Legacy Sisters" is the short form in page titles.
 - **Picture of the two sisters:** the owners asked for "a picture with two red headed sisters" (2026-12-09).
-  The About page hero now shows a drawn illustration of two red-headed sisters in the brand colors
+  A drawn illustration of two red-headed sisters in the brand colors is inset over the home page hero
+  photo (bottom left, where a "Move-in ready" badge used to be; Elias's call, so people see it) and is the
+  About page hero image
   (`public/images/legacy-sisters-illustration.svg`, hand-written SVG). It's a drawing on purpose: never a
   stock or AI photo presented as them. Swap in a real photo of Lisa and Michelle when they send one. The
   About page's share image (`ABOUT_IMAGE`) is still the kitchen JPG, since social sites don't show SVGs.
