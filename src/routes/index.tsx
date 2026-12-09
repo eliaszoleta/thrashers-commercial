@@ -163,14 +163,14 @@ export function Index() {
                 loading="eager"
               />
             </div>
-            {/* The owners asked for "a picture with two red headed sisters" (2026-12-09) and wanted it where
-                people see it: a drawn illustration (not a photo passed off as them), inset over the hero photo. */}
+            {/* The owners asked for "a picture with two red headed sisters" (2026-12-09); this is the
+                illustration of the two of them that they supplied, inset over the hero photo where people see it. */}
             <div className="absolute -bottom-6 left-4 sm:left-6 w-40 sm:w-60 lg:w-[280px] bg-card rounded-lg shadow-xl p-1.5 border border-border">
               <img
-                src="/images/legacy-sisters-illustration.svg"
-                alt="Illustration of two red-headed sisters holding a spray bottle and a feather duster"
-                width={800}
-                height={600}
+                src="/images/legacy-sisters-owners-illustration.webp"
+                alt="Illustration of the two red-headed sisters who own Legacy Sisters, holding a spray bottle and a feather duster"
+                width={1200}
+                height={737}
                 className="block w-full h-auto rounded-md"
                 loading="eager"
               />

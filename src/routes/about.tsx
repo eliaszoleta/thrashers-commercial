@@ -12,11 +12,9 @@ import {
 } from "../components/SeoSections";
 
 const ABOUT_IMAGE = "/images/new-construction-cleaning-clarksville-tn.jpg";
-// Drawn illustration of the two sisters (the owners asked for "a picture with two red headed sisters",
-// 2026-12-09). It's a drawing on purpose: never a stock or AI photo passed off as them. Swap in a real
-// photo of Lisa and Michelle when they send one. Kept off the share image (ABOUT_IMAGE) since social
-// sites don't show SVGs.
-const SISTERS_IMAGE = "/images/legacy-sisters-illustration.svg";
+// Illustration of the two sisters, supplied for the owners (2026-12-09: "a picture with two red headed
+// sisters"). Transparent background, so it sits on white here. The share image stays ABOUT_IMAGE.
+const SISTERS_IMAGE = "/images/legacy-sisters-owners-illustration.webp";
 
 export const Route = createFileRoute("/about")({
   head: () =>
@@ -105,13 +103,13 @@ function AboutPage() {
             </div>
           </div>
           <div className="lg:col-span-5">
-            <div className="rounded-xl overflow-hidden ring-4 ring-accent/30 shadow-xl aspect-4/3">
+            <div className="rounded-xl overflow-hidden ring-4 ring-accent/30 shadow-xl aspect-4/3 bg-white p-4 sm:p-6 flex items-center">
               <img
                 src={SISTERS_IMAGE}
-                alt="Illustration of two red-headed sisters holding a spray bottle and a feather duster"
-                width={800}
-                height={600}
-                className="w-full h-full object-cover"
+                alt="Illustration of the two red-headed sisters who own Legacy Sisters, holding a spray bottle and a feather duster"
+                width={1200}
+                height={737}
+                className="w-full h-auto"
                 loading="eager"
               />
             </div>

@@ -17,12 +17,11 @@
 - **Name:** the owners typed "legacy sister southern cleaning solution"; the site uses "Legacy Sisters
   Southern Cleaning Solutions" to match their domain. "Legacy Sisters" is the short form in page titles.
 - **Picture of the two sisters:** the owners asked for "a picture with two red headed sisters" (2026-12-09).
-  A drawn illustration of two red-headed sisters in the brand colors is inset over the home page hero
-  photo (bottom left, where a "Move-in ready" badge used to be; Elias's call, so people see it) and is the
-  About page hero image
-  (`public/images/legacy-sisters-illustration.svg`, hand-written SVG). It's a drawing on purpose: never a
-  stock or AI photo presented as them. Swap in a real photo of Lisa and Michelle when they send one. The
-  About page's share image (`ABOUT_IMAGE`) is still the kitchen JPG, since social sites don't show SVGs.
+  `public/images/legacy-sisters-owners-illustration.webp` (the illustration of the two of them supplied on
+  2026-12-09, transparent background, trimmed to 1200x737) is inset over the home page hero photo (bottom
+  left, in a white frame, where a "Move-in ready" badge used to be) and is the About page hero image (on
+  white). The About page's share image (`ABOUT_IMAGE`) is still the kitchen JPG. A placeholder drawing of
+  mine was used for a few hours before it and is gone.
 - Calls only: the application didn't say the number takes texts, so there's no SMS link.
 - No logo file was provided -- `SiteNavigation.tsx`'s `Logo` is an "L" monogram + text wordmark.
   Swap in a real `/public/logo.png` once one exists. `public/favicon.svg` is the same monogram.
