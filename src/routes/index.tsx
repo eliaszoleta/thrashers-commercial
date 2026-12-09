@@ -30,7 +30,7 @@ export const Route = createFileRoute("/")({
     pageHead({
       title: "New Construction & Commercial Cleaning | Clarksville, Dickson, Erin TN",
       description:
-        "Thrasher's Commercial Cleaning: a locally owned team cleaning newly built homes, offices, houses and apartments in Erin, Clarksville, Dickson and nearby, TN. Free quote.",
+        "Legacy Sisters Southern Cleaning Solutions: a locally owned team cleaning newly built homes, offices, houses and apartments in Erin, Clarksville, Dickson and nearby, TN. Free quote.",
       path: "/",
       jsonLd: [faqJsonLd(HOME_FAQS)],
     }),
@@ -80,7 +80,7 @@ const WHY_US = [
   },
   {
     title: "Homes and businesses",
-    text: "New builds, offices, houses and apartments, plus carpet, tile, dryer vent and duct cleaning.",
+    text: "New builds, offices, houses and apartments, plus carpet, tile and dryer vent cleaning.",
   },
   {
     title: "Works around your dates",
@@ -287,7 +287,7 @@ export function Index() {
               A Local Team That Cleans It Right
             </h2>
             <p className="text-primary-foreground/75 leading-relaxed">
-              Thrasher's is a family business, not a franchise. You deal directly with the owners,
+              Legacy Sisters is a family business, not a franchise. You deal directly with the owners,
               and every job is held to their standard.
             </p>
           </div>

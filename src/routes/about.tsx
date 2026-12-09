@@ -16,9 +16,9 @@ const ABOUT_IMAGE = "/images/new-construction-cleaning-clarksville-tn.jpg";
 export const Route = createFileRoute("/about")({
   head: () =>
     pageHead({
-      title: "About Us | Thrasher's Commercial Cleaning, Tennessee",
+      title: "About Us | Legacy Sisters Southern Cleaning Solutions, Tennessee",
       description:
-        "Thrasher's Commercial Cleaning is two sisters, Lisa Thrasher and Michelle Roden, cleaning newly built homes and businesses in Erin, Clarksville, Dickson and nearby.",
+        "Legacy Sisters Southern Cleaning Solutions is two sisters, Lisa Thrasher and Michelle Roden, cleaning newly built homes and businesses in Erin, Clarksville, Dickson and nearby.",
       path: "/about",
       image: ABOUT_IMAGE,
       imageAlt: "Freshly cleaned kitchen in a newly built home",
@@ -27,7 +27,7 @@ export const Route = createFileRoute("/about")({
           "@context": "https://schema.org",
           "@type": "AboutPage",
           url: absoluteUrl("/about"),
-          name: "About Thrasher's Commercial Cleaning",
+          name: "About Legacy Sisters Southern Cleaning Solutions",
           about: { "@id": BUSINESS_ID },
         },
         breadcrumbJsonLd([
@@ -79,9 +79,9 @@ function AboutPage() {
               Two Sisters, One Standard of Clean
             </h1>
             <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">
-              Thrasher's Commercial Cleaning is sisters {BUSINESS_INFO.owners[0]} and{" "}
+              Legacy Sisters Southern Cleaning Solutions is sisters {BUSINESS_INFO.owners[0]} and{" "}
               {BUSINESS_INFO.owners[1]}. Our specialty is cleaning newly built homes, and we also
-              clean offices, houses, apartments, carpet, tile, dryer vents and air ducts across
+              clean offices, houses, apartments, carpet, tile and dryer vents across
               Erin, Clarksville, Dickson, Dover, Waverly, McEwen and Cumberland City.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 pt-2">
@@ -118,7 +118,7 @@ function AboutPage() {
           <div className="text-center space-y-3">
             <h2 className="text-3xl sm:text-4xl font-extrabold text-white">Meet the Owners</h2>
             <p className="text-primary-foreground/80 max-w-2xl mx-auto leading-relaxed">
-              Thrasher's is owner-run, so you deal directly with the two sisters who own the
+              Legacy Sisters is owner-run, so you deal directly with the two sisters who own the
               business.
             </p>
           </div>

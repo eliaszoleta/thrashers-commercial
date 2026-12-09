@@ -8,9 +8,9 @@ import { Phone, Mail, MapPin, MessageSquare, CheckCircle2 } from "lucide-react";
 export const Route = createFileRoute("/contact")({
   head: () =>
     pageHead({
-      title: "Contact Us | Free Cleaning Quote | Thrasher's Commercial Cleaning",
+      title: "Contact Us | Free Cleaning Quote | Legacy Sisters Southern Cleaning Solutions",
       description:
-        "Call (931) 305-3494 or request a free online quote. Thrasher's cleans newly built homes, businesses, houses and apartments in Erin, Clarksville, Dickson and nearby, TN.",
+        "Call (931) 305-3494 or request a free online quote. Legacy Sisters cleans newly built homes, businesses, houses and apartments in Erin, Clarksville, Dickson and nearby, TN.",
       path: "/contact",
       jsonLd: [
         breadcrumbJsonLd([
@@ -56,7 +56,9 @@ function ContactPage() {
                   <div>
                     <h3 className="font-semibold text-foreground">Address</h3>
                     <p className="text-muted-foreground">{BUSINESS_INFO.address}</p>
-                    <p className="text-muted-foreground">{BUSINESS_INFO.stateName}</p>
+                    <p className="text-muted-foreground">
+                      {BUSINESS_INFO.city}, {BUSINESS_INFO.state} {BUSINESS_INFO.zip}
+                    </p>
                   </div>
                 </div>
 

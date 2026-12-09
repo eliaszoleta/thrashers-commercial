@@ -55,7 +55,7 @@ export function WorkShowcaseGallery() {
       // no matching "leave", which used to stop the slideshow for good.
       onPointerEnter={(e) => e.pointerType === "mouse" && setIsPaused(true)}
       onPointerLeave={(e) => e.pointerType === "mouse" && setIsPaused(false)}
-      aria-label="Thrasher's Commercial Cleaning work gallery"
+      aria-label="Legacy Sisters Southern Cleaning Solutions work gallery"
     >
       <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4 border-b border-border pb-6">
         <div className="space-y-2">

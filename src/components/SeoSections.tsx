@@ -1,6 +1,5 @@
 import { Link } from "@tanstack/react-router";
 import {
-  AirVent,
   ArrowRight,
   Building2,
   ChevronRight,
@@ -178,7 +177,6 @@ const SERVICE_ICONS: Record<string, LucideIcon> = {
   "carpet-cleaning": SprayCan,
   "tile-and-grout-cleaning": Grid3x3,
   "dryer-vent-cleaning": Fan,
-  "air-duct-cleaning": AirVent,
 };
 
 /**

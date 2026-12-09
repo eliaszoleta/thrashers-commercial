@@ -153,7 +153,7 @@ function AreaDetailPage() {
       <section className="bg-secondary/60 py-14 border-y border-border/80">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-8">
-            Cleaning in {page.city} with Thrasher's
+            Cleaning in {page.city} with Legacy Sisters
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {page.localNotes.map((note) => (

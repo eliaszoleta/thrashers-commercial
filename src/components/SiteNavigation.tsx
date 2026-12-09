@@ -12,7 +12,7 @@ const NAV_LINKS = [
   { to: "/contact", label: "Contact" },
 ] as const;
 
-// No logo file was supplied with the application -- a "T" monogram + text wordmark avoids
+// No logo file was supplied with the application -- an "L" monogram + text wordmark avoids
 // inventing a graphic mark the owners haven't approved. Swap for an <img> once a real logo exists.
 function Logo({ className = "", light = false }: { className?: string; light?: boolean }) {
   return (
@@ -23,16 +23,16 @@ function Logo({ className = "", light = false }: { className?: string; light?: b
         }`}
         aria-hidden="true"
       >
-        T
+        L
       </span>
       <span
         className={`font-display text-lg sm:text-xl font-extrabold leading-none tracking-tight ${
           light ? "text-white" : "text-foreground"
         }`}
       >
-        Thrasher's
-        <span className="block mt-1 text-[10.5px] font-sans font-bold tracking-[0.2em] uppercase text-accent">
-          Commercial Cleaning
+        Legacy Sisters
+        <span className="block mt-1 whitespace-nowrap text-[10.5px] font-sans font-bold tracking-[0.14em] uppercase text-accent">
+          Southern Cleaning Solutions
         </span>
       </span>
     </span>
@@ -220,7 +220,7 @@ export function SiteFooter() {
               <p className="flex items-start gap-2.5">
                 <MapPin className="w-4 h-4 text-accent shrink-0 mt-0.5" />
                 <span>
-                  {BUSINESS_INFO.address}, {BUSINESS_INFO.stateName}
+                  {BUSINESS_INFO.address}, {BUSINESS_INFO.city}, {BUSINESS_INFO.state} {BUSINESS_INFO.zip}
                   <br />
                   Serving {AREAS_SHORT}
                 </span>

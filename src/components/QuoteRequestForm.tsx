@@ -48,7 +48,6 @@ export const SERVICE_OPTIONS = [
   "Carpet Cleaning",
   "Tile & Grout Cleaning",
   "Dryer Vent Cleaning",
-  "Air Duct Cleaning",
 ] as const;
 
 export const CITY_OPTIONS: Option[] = [
@@ -58,7 +57,7 @@ export const CITY_OPTIONS: Option[] = [
 
 // The "size" and "how often / when" questions depend on the service: a new build or a house is
 // sized by square footage or bedrooms, a business by square footage, carpet by rooms, and the
-// one-off specialty jobs (carpet, tile, dryer vent, air duct, new construction) ask *when*
+// one-off specialty jobs (carpet, tile, dryer vent, new construction) ask *when*
 // instead of *how often*.
 const HOME_SIZE_OPTIONS: Option[] = [
   { value: "Studio / 1 Bedroom", label: "Studio / 1 Bedroom" },

@@ -21,15 +21,13 @@ import { absoluteUrl } from "../lib/site-config";
 // Site-wide LocalBusiness data: tells Google who the business is, where it is, when it's open
 // and which cities it serves. Keep it in sync with BUSINESS_INFO.
 // Opening hours aren't listed yet: add openingHoursSpecification here once the owners confirm them.
-// The application gave a street address but no town/ZIP, so the address only names the state
-// until that's confirmed (don't guess the town).
 const LOCAL_BUSINESS_JSON_LD = {
   "@context": "https://schema.org",
   "@type": ["LocalBusiness", "HomeAndConstructionBusiness"],
   "@id": BUSINESS_ID,
   name: BUSINESS_INFO.name,
   description:
-    "Owner-run Tennessee cleaning company offering new construction cleaning, commercial cleaning, house and apartment cleaning, carpet, tile and grout, dryer vent and air duct cleaning in Erin, Clarksville, Dickson, Dover, Waverly, McEwen and Cumberland City.",
+    "Owner-run Tennessee cleaning company offering new construction cleaning, commercial cleaning, house and apartment cleaning, carpet, tile and grout and dryer vent cleaning in Erin, Clarksville, Dickson, Dover, Waverly, McEwen and Cumberland City.",
   slogan: BUSINESS_INFO.tagline,
   url: absoluteUrl("/"),
   image: absoluteUrl(DEFAULT_OG_IMAGE),
@@ -39,7 +37,9 @@ const LOCAL_BUSINESS_JSON_LD = {
   address: {
     "@type": "PostalAddress",
     streetAddress: BUSINESS_INFO.address,
+    addressLocality: BUSINESS_INFO.city,
     addressRegion: BUSINESS_INFO.state,
+    postalCode: BUSINESS_INFO.zip,
     addressCountry: "US",
   },
   areaServed: AREA_PAGES.map((area) => ({
@@ -130,11 +130,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Thrasher's Commercial Cleaning | New Construction & Commercial Cleaning, TN" },
+      { title: "Legacy Sisters Southern Cleaning Solutions | New Construction Cleaning, TN" },
       {
         name: "description",
         content:
-          "New construction, commercial, house, apartment, carpet, tile and grout, dryer vent and air duct cleaning in Erin, Clarksville, Dickson and nearby Tennessee towns.",
+          "New construction, commercial, house, apartment, carpet, tile and grout and dryer vent cleaning in Erin, Clarksville, Dickson and nearby Tennessee towns.",
       },
       { name: "author", content: BUSINESS_INFO.name },
       { name: "theme-color", content: "#123d33" },

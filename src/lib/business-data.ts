@@ -6,8 +6,10 @@ export interface BusinessInfo {
   phone: string;
   phoneRaw: string;
   email: string;
-  /** Street address from the application. The city/ZIP weren't given -- add them once confirmed. */
+  /** Street address. */
   address: string;
+  city: string;
+  zip: string;
   /** Home state of the service area. */
   state: string;
   stateName: string;
@@ -18,13 +20,16 @@ export interface BusinessInfo {
 // Everything here comes from the owners' website application (Dec 6, 2026). Don't add claims
 // (years in business, licensed/insured, reviews) that they haven't given us.
 export const BUSINESS_INFO: BusinessInfo = {
-  name: "Thrasher's Commercial Cleaning",
+  name: "Legacy Sisters Southern Cleaning Solutions",
   tagline: "New construction, commercial and home cleaning across Middle Tennessee",
   owners: ["Lisa Thrasher", "Michelle Roden"],
   phone: "(931) 305-3494",
   phoneRaw: "9313053494",
   email: "lisagore957@gmail.com",
-  address: "311 H and K Drive",
+  // New address and business name from the owners' change requests (2026-12-09).
+  address: "267 Limekiln Rd",
+  city: "Erin",
+  zip: "37061",
   state: "TN",
   stateName: "Tennessee",
   // No Facebook page or Google Business profile yet (per the application).
@@ -62,7 +67,8 @@ export interface Specialty {
   imageAlt?: string;
 }
 
-// The services the owners picked on their application, plus new construction cleaning --
+// The services the owners picked on their application (minus air duct cleaning, dropped at their
+// request on 2026-12-09), plus new construction cleaning --
 // "2 sisters cleaning newly built homes" is how they describe the business, so it leads.
 export const CORE_SPECIALTIES: Specialty[] = [
   {
@@ -121,14 +127,6 @@ export const CORE_SPECIALTIES: Specialty[] = [
     summary: "Lint cleared from the dryer vent so your dryer runs better and safer.",
     image: "/images/dryer-vent-cleaning-erin-tn.jpg",
     imageAlt: "Technician fitting a foil dryer vent duct to the wall vent in Erin, TN",
-  },
-  {
-    id: "air-duct-cleaning",
-    title: "Air Duct Cleaning",
-    badge: "Cleaner Air",
-    summary: "Dust and debris cleaned out of your home's or building's air ducts.",
-    image: "/images/air-duct-cleaning-clarksville-tn.jpg",
-    imageAlt: "Ceiling air vent cover being removed for air duct cleaning in Clarksville, TN",
   },
 ];
 

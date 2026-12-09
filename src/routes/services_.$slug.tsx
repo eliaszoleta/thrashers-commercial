@@ -1,4 +1,4 @@
-import { createFileRoute, notFound } from "@tanstack/react-router";
+import { createFileRoute, notFound, redirect } from "@tanstack/react-router";
 import { BadgeCheck, CheckCircle2, Phone, ArrowRight } from "lucide-react";
 import { BUSINESS_INFO, PHONE_HREF } from "../lib/business-data";
 import { AREA_PAGES, getServicePage } from "../lib/seo-content";
@@ -15,6 +15,9 @@ import {
 
 export const Route = createFileRoute("/services_/$slug")({
   loader: ({ params }) => {
+    // Air duct cleaning was dropped at the owners' request (2026-12-09); send its old URL to the
+    // services list instead of a 404.
+    if (params.slug === "air-duct-cleaning") throw redirect({ to: "/services", statusCode: 301 });
     const page = getServicePage(params.slug);
     if (!page) throw notFound();
     return page;
@@ -155,7 +158,7 @@ function ServiceDetailPage() {
       {/* Why us */}
       <section className="bg-primary text-primary-foreground py-14">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl sm:text-4xl font-bold text-white mb-8">Why Choose Thrasher's</h2>
+          <h2 className="text-3xl sm:text-4xl font-bold text-white mb-8">Why Choose Legacy Sisters</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {page.whyUs.map((item) => (
               <div key={item.title} className="bg-white/5 border border-white/10 rounded-2xl p-6">

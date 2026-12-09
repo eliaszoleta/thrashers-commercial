@@ -7,9 +7,9 @@ import { Breadcrumbs, QuoteSection, ServiceLinkGrid } from "../components/SeoSec
 export const Route = createFileRoute("/service-areas")({
   head: () =>
     pageHead({
-      title: "Areas We Serve | Middle Tennessee Cleaning | Thrasher's",
+      title: "Areas We Serve | Middle Tennessee Cleaning | Legacy Sisters",
       description:
-        "Thrasher's Commercial Cleaning serves Erin, Clarksville, Dickson, Dover, Waverly, McEwen and Cumberland City, Tennessee.",
+        "Legacy Sisters Southern Cleaning Solutions serves Erin, Clarksville, Dickson, Dover, Waverly, McEwen and Cumberland City, Tennessee.",
       path: "/service-areas",
       jsonLd: [
         breadcrumbJsonLd([
@@ -31,7 +31,7 @@ function ServiceAreasPage() {
             Cleaning Service Areas in Middle Tennessee
           </h1>
           <p className="text-base text-muted-foreground leading-relaxed">
-            Thrasher's Commercial Cleaning cleans newly built homes, businesses, houses and
+            Legacy Sisters Southern Cleaning Solutions cleans newly built homes, businesses, houses and
             apartments in {AREA_PAGES.length} towns across Middle Tennessee. Choose your town to see
             what we offer there.
           </p>

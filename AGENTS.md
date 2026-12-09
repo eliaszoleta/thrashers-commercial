@@ -1,6 +1,8 @@
 # Project notes
 
-- Website for Thrasher's Commercial Cleaning (owners Lisa Thrasher and Michelle Roden, two sisters),
+- Website for Legacy Sisters Southern Cleaning Solutions (owners Lisa Thrasher and Michelle Roden, two
+  sisters; it was "Thrasher's Commercial Cleaning" until the owners renamed it on 2026-12-09 -- the repo
+  name and the Clean Estimator request still say Thrasher's), live at legacysisterssoutherncleaningsolutions.com,
   serving Erin, Clarksville, Dickson, Dover, Waverly, McEwen and Cumberland City, Tennessee.
   Clean Estimator "Starter" website plan (quote form + email alerts; no AI chatbot).
   Standalone; edit it directly in this repo.
@@ -10,17 +12,24 @@
 - **Only state what the owners gave us** on their application (Dec 6, 2026): name, owners, "2 sisters
   cleaning newly built homes", phone, email, street address, services and towns. No prices, years in
   business, licensed/insured claims, reviews or quotes from the owners -- add them only once confirmed.
-- The street address (311 H and K Drive) came without a town or ZIP: the site shows it with "Tennessee"
-  and the LocalBusiness schema leaves `addressLocality` out. Add the town/ZIP once confirmed.
+- Address: 267 Limekiln Rd, Erin, TN 37061 (owners' change request, 2026-12-09; it was 311 H and K Drive
+  with no town). Shown in the footer and on Contact, and in the LocalBusiness schema with town and ZIP.
+- **Name:** the owners typed "legacy sister southern cleaning solution"; the site uses "Legacy Sisters
+  Southern Cleaning Solutions" to match their domain. "Legacy Sisters" is the short form in page titles.
+- **Photo of the two sisters:** asked for (two red-headed sisters) on 2026-12-09; waiting on a real photo
+  from the owners. Never use a stock or AI image presented as them.
 - Calls only: the application didn't say the number takes texts, so there's no SMS link.
-- No logo file was provided -- `SiteNavigation.tsx`'s `Logo` is a "T" monogram + text wordmark.
+- No logo file was provided -- `SiteNavigation.tsx`'s `Logo` is an "L" monogram + text wordmark.
   Swap in a real `/public/logo.png` once one exists. `public/favicon.svg` is the same monogram.
 - No reviews yet -- `TESTIMONIALS` is intentionally empty. Don't invent testimonials.
 
 ## Services
 
 - New Construction Cleaning leads (it's how the owners describe the business), then the seven services
-  they ticked: Commercial, House, Apartment, Carpet, Tile & Grout, Dryer Vent, Air Duct.
+  they ticked: Commercial, House, Apartment, Carpet, Tile & Grout, Dryer Vent. **No air duct cleaning**:
+  dropped at the owners' request on 2026-12-09 (they ticked it on the application). Its old URL
+  `/services/air-duct-cleaning` 301s to `/services`. New construction cleaning still covers windows and
+  drywall dust (and wiping vent covers and returns, which is surface cleaning, not duct cleaning).
 - Cards: `CORE_SPECIALTIES` in `business-data.ts`. Pages: `SERVICE_PAGES` in `src/lib/seo-content.ts`
   → `/services/:slug`. Town pages: `AREA_PAGES` (same file) → `/service-areas/:slug`. Both are added
   to the sitemap automatically. The quote form's service list is `SERVICE_OPTIONS` in
@@ -45,9 +54,9 @@
 
 - The quote form posts to `/api/quote` (`src/routes/api.quote.ts`), which sends the lead, server to server, to
   Clean Estimator's `https://www.cleanestimator.com/api/website-lead`. That endpoint emails the owners
-  (the email on Thrasher's website request) every answer from the form, reply-to the visitor
+  (the email on the business's website request) every answer from the form, reply-to the visitor
   (cleaning-quote-estimator `backend/src/routes/websiteLead.js`). No keys live in this repo.
-- **It finds Thrasher's by this site's address**: the Sample Site URL, Live website or chosen domain saved on
+- **It finds the business by this site's address**: the Sample Site URL, Live website or chosen domain saved on
   the request in Clean Estimator's Admin > Request must match the host the site is served from (with or
   without `www.`). So once the site is on its real domain, put that domain in "Live website". For an address
   that isn't saved there, set `CLEAN_ESTIMATOR_SITE_ID` (the request's id) in Vercel.
@@ -66,7 +75,7 @@
 
 - All photos are generic stock images from the pool shared across our cleaning-client sites (none are
   another client's own job photos); swap in real job photos when the owners send them. The New
-  Construction (`new-construction-job-site-...`), Tile & Grout, Dryer Vent and Air Duct photos were
+  Construction (`new-construction-job-site-...`), Tile & Grout and Dryer Vent photos were
   supplied on 2026-12-07 to replace mismatched ones; the old finished-kitchen photo
   (`new-construction-cleaning-clarksville-tn.jpg`) is still used on the home page "From Job Site to
   Move-In Ready" block and the About page.

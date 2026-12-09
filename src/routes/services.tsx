@@ -9,9 +9,9 @@ import { CheckCircle2, ClipboardList, ArrowRight, HardHat, Phone } from "lucide-
 export const Route = createFileRoute("/services")({
   head: () =>
     pageHead({
-      title: "Cleaning Services in Clarksville, Dickson & Erin, TN | Thrasher's",
+      title: "Cleaning Services in Clarksville, Dickson & Erin, TN | Legacy Sisters",
       description:
-        "New construction, commercial, house, apartment, carpet, tile and grout, dryer vent and air duct cleaning in Erin, Clarksville, Dickson and nearby, TN.",
+        "New construction, commercial, house, apartment, carpet, tile and grout and dryer vent cleaning in Erin, Clarksville, Dickson and nearby, TN.",
       path: "/services",
       jsonLd: [
         breadcrumbJsonLd([
@@ -54,7 +54,7 @@ export function ServicesPage() {
           Our Cleaning Services
         </h1>
         <p className="text-base sm:text-lg text-muted-foreground max-w-2xl mx-auto">
-          From newly built homes to offices, apartments, carpet and air ducts: one owner-run team
+          From newly built homes to offices, apartments, carpet and tile: one owner-run team
           for every kind of clean.
         </p>
       </section>

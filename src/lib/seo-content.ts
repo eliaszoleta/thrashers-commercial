@@ -70,13 +70,13 @@ export const SERVICE_PAGES: ServicePage[] = [
     name: "New Construction Cleaning",
     formValue: "New Construction Cleaning",
     specialtyId: "new-construction-cleaning",
-    metaTitle: "New Construction Cleaning in Clarksville & Dickson, TN | Thrasher's",
+    metaTitle: "New Construction Cleaning in Clarksville & Dickson, TN | Legacy Sisters",
     metaDescription:
       "Post-construction cleaning for newly built homes in Clarksville, Dickson, Erin and nearby Tennessee towns. Builders and homeowners: call (931) 305-3494.",
     summary: "Builder's dust, stickers and debris cleaned up so a new home is move-in ready.",
     h1: "New Construction Cleaning in Middle Tennessee",
     intro: [
-      'Cleaning newly built homes is what Thrasher\'s Commercial Cleaning is known for. Our team takes a house from "the crew just left" to "ready for the keys": drywall dust off every surface, stickers and residue off windows and fixtures, and floors cleaned from wall to wall.',
+      'Cleaning newly built homes is what Legacy Sisters Southern Cleaning Solutions is known for. Our team takes a house from "the crew just left" to "ready for the keys": drywall dust off every surface, stickers and residue off windows and fixtures, and floors cleaned from wall to wall.',
       `We work with builders, contractors and new homeowners across ${AREAS_LINE}, Tennessee. Tell us where the house is and when it needs to be ready, and we'll fit it into the schedule.`,
     ],
     idealFor: [
@@ -163,13 +163,13 @@ export const SERVICE_PAGES: ServicePage[] = [
     name: "Commercial Cleaning",
     formValue: "Commercial Cleaning",
     specialtyId: "commercial-cleaning",
-    metaTitle: "Commercial Cleaning in Clarksville & Dickson, TN | Thrasher's",
+    metaTitle: "Commercial Cleaning in Clarksville & Dickson, TN | Legacy Sisters",
     metaDescription:
       "Office and commercial cleaning in Clarksville, Dickson, Erin, Dover and Waverly, TN. Scheduled around your business hours. Call (931) 305-3494.",
     summary: "Offices and workspaces cleaned on a schedule that fits your hours.",
     h1: "Commercial Cleaning in Clarksville, Dickson & Nearby",
     intro: [
-      "A clean workplace makes a better first impression on customers and a better day for your staff. Thrasher's Commercial Cleaning cleans offices, shops and other commercial spaces across Middle Tennessee.",
+      "A clean workplace makes a better first impression on customers and a better day for your staff. Legacy Sisters Southern Cleaning Solutions cleans offices, shops and other commercial spaces across Middle Tennessee.",
       `Pick a weekly, bi-weekly or monthly schedule, or book a one-time deep clean. We can come before you open or after you close, so the work never gets in your way. We serve ${AREAS_LINE}.`,
     ],
     idealFor: [
@@ -227,7 +227,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
       {
         title: "One call for more",
-        text: "Carpet, tile and grout and air duct cleaning are available from the same team.",
+        text: "Carpet, tile and grout and dryer vent cleaning are available from the same team.",
       },
     ],
     faqs: [
@@ -256,13 +256,13 @@ export const SERVICE_PAGES: ServicePage[] = [
     name: "House Cleaning",
     formValue: "House Cleaning",
     specialtyId: "house-cleaning",
-    metaTitle: "House Cleaning in Clarksville, Dickson & Erin, TN | Thrasher's",
+    metaTitle: "House Cleaning in Clarksville, Dickson & Erin, TN | Legacy Sisters",
     metaDescription:
       "Weekly, bi-weekly, monthly or one-time house cleaning in Clarksville, Dickson, Erin and nearby Tennessee towns. Call (931) 305-3494 for a free quote.",
     summary: "Regular or one-time house cleaning that keeps every room fresh.",
     h1: "House Cleaning in Clarksville, Dickson & Erin",
     intro: [
-      "Come home to a clean house without giving up your weekend. Thrasher's Commercial Cleaning cleans homes across Middle Tennessee, room by room, kitchen to bathrooms.",
+      "Come home to a clean house without giving up your weekend. Legacy Sisters Southern Cleaning Solutions cleans homes across Middle Tennessee, room by room, kitchen to bathrooms.",
       `Choose weekly, bi-weekly or monthly cleaning, or book a one-time clean to catch up before guests arrive. We serve ${AREAS_LINE}.`,
     ],
     idealFor: [
@@ -349,13 +349,13 @@ export const SERVICE_PAGES: ServicePage[] = [
     name: "Apartment Cleaning",
     formValue: "Apartment Cleaning",
     specialtyId: "apartment-cleaning",
-    metaTitle: "Apartment Cleaning in Clarksville, TN | Move-In & Move-Out | Thrasher's",
+    metaTitle: "Apartment Cleaning in Clarksville, TN | Move-In & Move-Out | Legacy Sisters",
     metaDescription:
       "Apartment cleaning in Clarksville, Dickson and nearby, including move-in and move-out cleans for renters and landlords. Call (931) 305-3494.",
     summary: "Detailed apartment cleans, including move-in and move-out.",
     h1: "Apartment Cleaning in Clarksville & Nearby",
     intro: [
-      "Whether you're settling in, moving out or just want your place to feel fresh again, Thrasher's Commercial Cleaning cleans apartments of every size, from studios to multi-bedroom units.",
+      "Whether you're settling in, moving out or just want your place to feel fresh again, Legacy Sisters Southern Cleaning Solutions cleans apartments of every size, from studios to multi-bedroom units.",
       "Landlords and property managers can book us between tenants to get a unit ready to show. Renters can book a move-out clean before the final walk-through.",
     ],
     idealFor: [
@@ -441,13 +441,13 @@ export const SERVICE_PAGES: ServicePage[] = [
     name: "Carpet Cleaning",
     formValue: "Carpet Cleaning",
     specialtyId: "carpet-cleaning",
-    metaTitle: "Carpet Cleaning in Erin, Dickson & Clarksville, TN | Thrasher's",
+    metaTitle: "Carpet Cleaning in Erin, Dickson & Clarksville, TN | Legacy Sisters",
     metaDescription:
       "Carpet and rug cleaning for homes and businesses in Erin, Dickson, Clarksville and nearby Tennessee towns. Call (931) 305-3494 for a free quote.",
     summary: "Carpets and rugs cleaned to lift ground-in dirt and spots.",
     h1: "Carpet Cleaning in Erin, Dickson & Clarksville",
     intro: [
-      "Vacuuming only gets the top layer. Thrasher's Commercial Cleaning deep cleans carpets and rugs to lift the dirt that's ground in, freshen up traffic lanes and work on spots and stains.",
+      "Vacuuming only gets the top layer. Legacy Sisters Southern Cleaning Solutions deep cleans carpets and rugs to lift the dirt that's ground in, freshen up traffic lanes and work on spots and stains.",
       `We clean carpet in homes, apartments and businesses across ${AREAS_LINE}. Pair it with a house, move-out or commercial clean and the whole place is done in one visit.`,
     ],
     idealFor: [
@@ -516,13 +516,13 @@ export const SERVICE_PAGES: ServicePage[] = [
     name: "Tile & Grout Cleaning",
     formValue: "Tile & Grout Cleaning",
     specialtyId: "tile-and-grout-cleaning",
-    metaTitle: "Tile & Grout Cleaning in Clarksville & Dickson, TN | Thrasher's",
+    metaTitle: "Tile & Grout Cleaning in Clarksville & Dickson, TN | Legacy Sisters",
     metaDescription:
       "Tile and grout cleaning for kitchens, bathrooms, showers and floors in Clarksville, Dickson, Erin and nearby. Call (931) 305-3494 for a free quote.",
     summary: "Grimy grout lines and dull tile scrubbed back to clean.",
     h1: "Tile & Grout Cleaning in Clarksville & Dickson",
     intro: [
-      "Grout is porous, so it soaks up dirt, grease and soap scum that a mop just spreads around. Thrasher's Commercial Cleaning scrubs tile floors, showers and backsplashes and the grout lines between them.",
+      "Grout is porous, so it soaks up dirt, grease and soap scum that a mop just spreads around. Legacy Sisters Southern Cleaning Solutions scrubs tile floors, showers and backsplashes and the grout lines between them.",
       `We clean tile in kitchens, bathrooms, entryways and commercial spaces across ${AREAS_LINE}.`,
     ],
     idealFor: [
@@ -590,14 +590,14 @@ export const SERVICE_PAGES: ServicePage[] = [
     name: "Dryer Vent Cleaning",
     formValue: "Dryer Vent Cleaning",
     specialtyId: "dryer-vent-cleaning",
-    metaTitle: "Dryer Vent Cleaning in Erin, Clarksville & Dickson, TN | Thrasher's",
+    metaTitle: "Dryer Vent Cleaning in Erin, Clarksville & Dickson, TN | Legacy Sisters",
     metaDescription:
       "Dryer vent cleaning in Erin, Clarksville, Dickson and nearby Tennessee towns. Clear the lint, help your dryer work better. Call (931) 305-3494.",
     summary: "Lint cleared from the dryer vent so your dryer runs better and safer.",
     h1: "Dryer Vent Cleaning in Erin, Clarksville & Dickson",
     intro: [
       "The lint trap only catches part of the lint. The rest builds up in the vent line, which makes the dryer work harder, takes longer to dry clothes and is a fire risk.",
-      `Thrasher's Commercial Cleaning clears lint out of dryer vents for homes and rentals across ${AREAS_LINE}.`,
+      `Legacy Sisters Southern Cleaning Solutions clears lint out of dryer vents for homes and rentals across ${AREAS_LINE}.`,
     ],
     idealFor: [
       "Clothes taking more than one cycle to dry",
@@ -651,81 +651,13 @@ export const SERVICE_PAGES: ServicePage[] = [
     image: "/images/dryer-vent-cleaning-erin-tn.jpg",
     imageAlt: "Technician fitting a foil dryer vent duct to the wall vent in Erin, TN",
   },
-  {
-    slug: "air-duct-cleaning",
-    name: "Air Duct Cleaning",
-    formValue: "Air Duct Cleaning",
-    specialtyId: "air-duct-cleaning",
-    image: "/images/air-duct-cleaning-clarksville-tn.jpg",
-    imageAlt: "Ceiling air vent cover being removed for air duct cleaning in Clarksville, TN",
-    metaTitle: "Air Duct Cleaning in Clarksville & Dickson, TN | Thrasher's",
-    metaDescription:
-      "Air duct cleaning for homes and businesses in Clarksville, Dickson, Erin and nearby Tennessee towns. Great after construction. Call (931) 305-3494.",
-    summary: "Dust and debris cleaned out of your air ducts.",
-    h1: "Air Duct Cleaning in Clarksville & Dickson",
-    intro: [
-      "Dust, pet hair and construction debris collect inside air ducts and get blown back out every time the system runs. Thrasher's Commercial Cleaning cleans air ducts in homes and businesses across Middle Tennessee.",
-      "It's especially worth doing after construction or a remodel, when drywall dust has settled into the vents. We serve " +
-        AREAS_LINE +
-        ".",
-    ],
-    idealFor: [
-      "Newly built or remodeled homes",
-      "Homes with pets",
-      "Moving into a home that's new to you",
-      "Offices and commercial spaces",
-    ],
-    included: [
-      {
-        area: "Ducts & vents",
-        tasks: [
-          "Supply and return vents cleaned",
-          "Dust and debris removed from duct runs",
-          "Vent covers removed and washed",
-          "Area around each vent wiped down",
-        ],
-      },
-    ],
-    whyUs: [
-      {
-        title: "Great after construction",
-        text: "Newly built homes are our specialty, so we know how much dust ends up in the vents.",
-      },
-      {
-        title: "Homes and businesses",
-        text: "From a single-family home to a commercial space.",
-      },
-      {
-        title: "One team for the whole job",
-        text: "Pair it with a new construction or house clean.",
-      },
-    ],
-    faqs: [
-      {
-        question: "Should air ducts be cleaned after construction?",
-        answer:
-          "It's a good idea. Drywall dust and debris from building or remodeling often ends up in the ducts and gets blown around the house once the system runs.",
-      },
-      {
-        question: "How often should air ducts be cleaned?",
-        answer:
-          "There's no fixed rule. It's worth doing after construction or a remodel, when moving into a home, or if you notice dust blowing from the vents.",
-      },
-      {
-        question: "How much does air duct cleaning cost?",
-        answer:
-          "It depends on the size of the home or building and the number of vents. Request a free quote for a price.",
-      },
-      QUOTE_FAQ,
-    ],
-  },
 ];
 
 function areaFaqs(city: string, extra: Faq): Faq[] {
   return [
     {
       question: `What cleaning services do you offer in ${city}?`,
-      answer: `In ${city} we offer new construction cleaning, commercial cleaning, house and apartment cleaning, carpet cleaning, tile and grout cleaning, dryer vent cleaning and air duct cleaning.`,
+      answer: `In ${city} we offer new construction cleaning, commercial cleaning, house and apartment cleaning, carpet cleaning, tile and grout cleaning and dryer vent cleaning.`,
     },
     extra,
     {
@@ -751,12 +683,12 @@ function area(
     state: "TN",
     stateName: "Tennessee",
     formValue: city,
-    metaTitle: `Cleaning Services in ${city}, TN | Thrasher's Commercial Cleaning`,
+    metaTitle: `Cleaning Services in ${city}, TN | Legacy Sisters Southern Cleaning Solutions`,
     metaDescription: `New construction, commercial, house and carpet cleaning in ${city}, TN (${county}). Locally owned and run. Call ${PHONE} for a free quote.`,
     h1: `Cleaning Services in ${city}, TN`,
     intro: [
       intro,
-      `From newly built homes and offices to apartments, carpet and air ducts, one owner-run team handles it. Call ${PHONE} or request a free quote below.`,
+      `From newly built homes and offices to apartments, carpet and tile, one owner-run team handles it. Call ${PHONE} or request a free quote below.`,
     ],
     localNotes,
     neighborhoods,
@@ -772,7 +704,7 @@ export const AREA_PAGES: AreaPage[] = [
     "erin",
     "Erin",
     "Houston County",
-    "Thrasher's Commercial Cleaning cleans homes and businesses in Erin and around Houston County, from newly built houses to offices and rentals.",
+    "Legacy Sisters Southern Cleaning Solutions cleans homes and businesses in Erin and around Houston County, from newly built houses to offices and rentals.",
     [
       {
         title: "Close to home",
@@ -798,7 +730,7 @@ export const AREA_PAGES: AreaPage[] = [
     "clarksville",
     "Clarksville",
     "Montgomery County",
-    "Clarksville is growing fast, with new neighborhoods going up all the time. Thrasher's Commercial Cleaning helps builders and new homeowners get those houses move-in ready, and keeps Clarksville homes, apartments and offices clean.",
+    "Clarksville is growing fast, with new neighborhoods going up all the time. Legacy Sisters Southern Cleaning Solutions helps builders and new homeowners get those houses move-in ready, and keeps Clarksville homes, apartments and offices clean.",
     [
       {
         title: "New neighborhoods",
@@ -825,7 +757,7 @@ export const AREA_PAGES: AreaPage[] = [
     "dickson",
     "Dickson",
     "Dickson County",
-    "Thrasher's Commercial Cleaning serves Dickson and Dickson County with new construction cleaning, commercial cleaning and regular house cleaning.",
+    "Legacy Sisters Southern Cleaning Solutions serves Dickson and Dickson County with new construction cleaning, commercial cleaning and regular house cleaning.",
     [
       {
         title: "New construction",
@@ -836,7 +768,7 @@ export const AREA_PAGES: AreaPage[] = [
         text: "Commercial cleaning for Dickson businesses, before or after hours.",
       },
       {
-        title: "Carpet, tile & ducts",
+        title: "Carpet, tile & dryer vents",
         text: "Specialty cleaning from the same team.",
       },
     ],
@@ -852,7 +784,7 @@ export const AREA_PAGES: AreaPage[] = [
     "dover",
     "Dover",
     "Stewart County",
-    "From homes near Lake Barkley to businesses in town, Thrasher's Commercial Cleaning brings the same careful work to Dover and Stewart County.",
+    "From homes near Lake Barkley to businesses in town, Legacy Sisters Southern Cleaning Solutions brings the same careful work to Dover and Stewart County.",
     [
       {
         title: "Homes & lake houses",
@@ -879,7 +811,7 @@ export const AREA_PAGES: AreaPage[] = [
     "waverly",
     "Waverly",
     "Humphreys County",
-    "Thrasher's Commercial Cleaning serves Waverly and Humphreys County with new construction, commercial, house and specialty cleaning.",
+    "Legacy Sisters Southern Cleaning Solutions serves Waverly and Humphreys County with new construction, commercial, house and specialty cleaning.",
     [
       {
         title: "New and rebuilt homes",
@@ -905,7 +837,7 @@ export const AREA_PAGES: AreaPage[] = [
     "mcewen",
     "McEwen",
     "Humphreys County",
-    "Thrasher's Commercial Cleaning cleans homes, new builds and businesses in McEwen and the surrounding part of Humphreys County.",
+    "Legacy Sisters Southern Cleaning Solutions cleans homes, new builds and businesses in McEwen and the surrounding part of Humphreys County.",
     [
       {
         title: "New builds",
@@ -917,21 +849,21 @@ export const AREA_PAGES: AreaPage[] = [
       },
       {
         title: "Specialty cleaning",
-        text: "Carpet, tile and grout, dryer vent and air duct cleaning.",
+        text: "Carpet, tile and grout and dryer vent cleaning.",
       },
     ],
     ["Humphreys County", "Waverly", "Dickson"],
     ["waverly", "dickson", "erin"],
     {
-      question: "Do you clean air ducts in McEwen?",
-      answer: "Yes. We clean air ducts for homes and businesses in McEwen.",
+      question: "Do you clean dryer vents in McEwen?",
+      answer: "Yes. We clear lint out of dryer vents for homes and rentals in McEwen.",
     },
   ),
   area(
     "cumberland-city",
     "Cumberland City",
     "Stewart County",
-    "Thrasher's Commercial Cleaning serves Cumberland City along the Cumberland River with house, new construction and commercial cleaning.",
+    "Legacy Sisters Southern Cleaning Solutions serves Cumberland City along the Cumberland River with house, new construction and commercial cleaning.",
     [
       {
         title: "Close by",
@@ -977,7 +909,7 @@ export const HOME_FAQS: Faq[] = [
   {
     question: "What cleaning services do you offer?",
     answer:
-      "New construction cleaning, commercial cleaning, house cleaning, apartment cleaning, carpet cleaning, tile and grout cleaning, dryer vent cleaning and air duct cleaning.",
+      "New construction cleaning, commercial cleaning, house cleaning, apartment cleaning, carpet cleaning, tile and grout cleaning and dryer vent cleaning.",
   },
   {
     question: "Do you work with home builders?",

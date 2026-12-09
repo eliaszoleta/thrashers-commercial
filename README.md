@@ -1,4 +1,4 @@
-# Thrasher's Commercial Cleaning website
+# Legacy Sisters Southern Cleaning Solutions website (formerly Thrasher's Commercial Cleaning)
 
 TanStack Start + React + TypeScript + Tailwind CSS. Built from the same template as our other cleaning-client sites.
 See `AGENTS.md` for what's on the site and what still needs the owners' input.
